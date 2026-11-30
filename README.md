@@ -100,7 +100,7 @@ We will reproduce the analysis in the article below. Make sure to read it carefu
 -  The data are available at the [journal website](https://journals.sagepub.com/doi/abs/10.1177/0022002717692652)
 
 ### Session 9: Final workshop
-- [Final assessment](Final-Assessment.pdf): what to prepare and bring to class on Monday 14 December.
+- [Final assessment](Final-Assessment.pdf): what to prepare. **Send your replication package (code and data) to kevin.koehler@santannapisa.it by Friday 11 December**, then present and explain your work in class on Monday 14 December.
 
 Slides and code for each session will be posted here before class.
 
