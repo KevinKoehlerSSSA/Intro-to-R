@@ -94,7 +94,8 @@ We will reproduce the analysis in the article below. Make sure to read it carefu
 - Reading: Section 12, "Panel structure: the same units, again and again", of the course reader [*Could It Be Chance?*](Reader-Hypothesis-Testing.pdf). The reader has been updated with this new section: download it again.
 
 ### Session 8: Regression models for binary outcomes
-- Readings: Kennedy and Waggoner 2021, Chapter 7 (focus on section 7.6 Binary Response Models).
+- Main reading: Section 13, "Yes or no: from a straight line to logistic regression", of the course reader [*Could It Be Chance?*](Reader-Hypothesis-Testing.pdf). The reader has been updated with this new section: download it again.
+- Additional reading: Kennedy and Waggoner 2021, Chapter 7 (focus on section 7.6 Binary Response Models).
 -  De Bruin, Erica. 2018. "Preventing Coups d'état: How Counterbalancing Works." *Journal of Conflict Resolution* 62 (7): 1433–58. [doi: 10.1177/0022002717692652](https://doi.org/10.1177/0022002717692652)
 -  The data are available at the [journal website](https://journals.sagepub.com/doi/abs/10.1177/0022002717692652)
 
