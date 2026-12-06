@@ -39,7 +39,7 @@ In the first part of the class, we will work with data on Tunisia. Below are the
 | 6 | Mon 23 Nov | 16:00–18:00 | Linear regression |
 | 7 | Mon 30 Nov | 09:00–11:00 | Replication I: U.S. Soft-Power and Foreign Policy Behavior (OLS) |
 | 8 | Mon 7 Dec | 16:00–18:00 | Regression models for binary outcomes |
-| 9 | Mon 14 Dec | 16:00–18:00 | Replication II: Does Counterbalancing Prevent Military Coups? (Logistic Regression) |
+| 9 | Mon 14 Dec | 16:00–18:00 | Final workshop |
 
 The final code file is due on the last day of class, Monday 14 December.
 
@@ -99,6 +99,8 @@ We will reproduce the analysis in the article below. Make sure to read it carefu
 - Additional reading: Kennedy and Waggoner 2021, Chapter 7 (focus on section 7.6 Binary Response Models).
 -  De Bruin, Erica. 2018. "Preventing Coups d'état: How Counterbalancing Works." *Journal of Conflict Resolution* 62 (7): 1433–58. [doi: 10.1177/0022002717692652](https://doi.org/10.1177/0022002717692652)
 -  The data are available at the [journal website](https://journals.sagepub.com/doi/abs/10.1177/0022002717692652)
+- [Code session 8](session8_coups.R): the R script we use in class.
+- [Data session 8](esd_preventingcoups_data.dta): De Bruin's replication data. Save it in the `data` folder of your course folder.
 
 ### Session 9: Final workshop
 - [Final assessment](Final-Assessment.pdf): what to prepare. **Send your replication package (code and data) to kevin.koehler@santannapisa.it by Friday 11 December**, then present and explain your work in class on Monday 14 December.
