@@ -101,6 +101,7 @@ We will reproduce the analysis in the article below. Make sure to read it carefu
 -  The data are available at the [journal website](https://journals.sagepub.com/doi/abs/10.1177/0022002717692652)
 - [Code session 8](session8_coups.R): the R script we use in class.
 - [Data session 8](esd_preventingcoups_data.dta): De Bruin's replication data. Save it in the `data` folder of your course folder.
+- [Lab session 8](session8_lab.R): the lab worksheet, with gaps to fill. Save it in the `scripts` folder of your course folder and open it in RStudio.
 
 ### Session 9: Final workshop
 - [Final assessment](Final-Assessment.pdf): what to prepare. **Send your replication package (code and data) to kevin.koehler@santannapisa.it by Friday 11 December**, then present and explain your work in class on Monday 14 December.
