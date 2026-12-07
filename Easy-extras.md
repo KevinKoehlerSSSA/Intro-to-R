@@ -98,6 +98,8 @@ First come websites to play with, in class or at home. The next headings follow 
 
 - [Spurious Correlations](https://tylervigen.com/spurious-correlations) · *browse, 5 min*\
   Stuff Gena has shown you in class. Nicolas Cage films and drownings in swimming pools move together: prepare your tin foil hats!
+- [Simpson's Paradox](https://www.youtube.com/watch?v=ebEkn-BiW5k) · *video, 5 min*\
+  minutephysics: a relationship that holds in every group can reverse when the groups are pooled. A third variable can change the sign of a line.
 
 ## Lines, slopes and regression (Sessions 6 and 7)
 
